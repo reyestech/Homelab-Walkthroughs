@@ -20,7 +20,7 @@ Do them in order, because Pi-hole runs on the Proxmox server.
 ## 🏗️ How it fits together
 
 ```mermaid
-flowchart LR
+flowchart TD
     D["📱 My devices"] -->|"Where is github.com?"| P
     subgraph S["🖥️ ASUS ExpertCenter PN64 (lab-pve-01)"]
         P["🛑 Pi-hole<br/>lab-dns-01"]
